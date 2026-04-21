@@ -1,6 +1,16 @@
 import os
+import sys
+from datetime import datetime
 from typing import Optional, Annotated
 from fastapi import FastAPI, Query, HTTPException, Header
+
+# Add root directory to sys.path for Vercel discovery
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from core.saju_engine import SajuEngine
+from core.daeun_engine import DaeunEngine
+from core.analysis_engine import AnalysisEngine
+from core.fortune_engine import FortuneEngine
 
 app = FastAPI(title="Precise Saju-Manse Engine API")
 

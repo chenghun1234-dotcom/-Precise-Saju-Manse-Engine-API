@@ -4,8 +4,14 @@ from datetime import datetime, timedelta
 from korean_lunar_calendar import KoreanLunarCalendar
 
 class SajuEngine:
-    def __init__(self, data_dir="data"):
-        self.data_dir = data_dir
+    def __init__(self, data_dir=None):
+        # Default data directory relative to this file
+        if data_dir is None:
+            base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            self.data_dir = os.path.join(base_dir, "data")
+        else:
+            self.data_dir = data_dir
+            
         self.solar_terms = self._load_data("solar_terms.json")
         self.interpretations = self._load_data("interpretations.json")
         
@@ -23,6 +29,9 @@ class SajuEngine:
         if os.path.exists(path):
             with open(path, "r", encoding="utf-8") as f:
                 return json.load(f)
+        else:
+            # Fallback for debugging if file not found
+            print(f"DEBUG: File not found at {path}")
         return {}
 
     def get_pillar(self, stem_idx, branch_idx):
