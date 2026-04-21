@@ -1,0 +1,58 @@
+openapi: 3.0.0
+info:
+  title: Precise Saju-Manse Engine API
+  version: 1.0.0
+  description: Professional Saju (Four Pillars of Destiny) API with precision astronomical calculation and multi-language support.
+paths:
+  /v1/analyze:
+    get:
+      summary: Comprehensive Saju & Daeun Analysis
+      parameters:
+        - name: dob
+          in: query
+          required: true
+          schema: { type: string }
+          description: "YYYYMMDDHHMM (e.g. 199001011430)"
+        - name: gender
+          in: query
+          required: true
+          schema: { type: string, enum: [male, female] }
+        - name: is_lunar
+          in: query
+          schema: { type: boolean, default: false }
+        - name: is_intercalary
+          in: query
+          schema: { type: boolean, default: false }
+        - name: yaja_mode
+          in: query
+          schema: { type: boolean, default: true }
+        - name: longitude_adj
+          in: query
+          schema: { type: boolean, default: true }
+        - name: lang
+          in: query
+          schema: { type: string, enum: [ko, jp, en], default: ko }
+      responses:
+        '200':
+          description: Successful analysis
+          content:
+            application/json:
+              schema: { type: object }
+  /v1/fortune/today:
+    get:
+      summary: Daily Fortune based on Day Master
+      parameters:
+        - name: day_master
+          in: query
+          required: true
+          schema: { type: string }
+          description: "Stem of Day Master (e.g. 甲)"
+        - name: lang
+          in: query
+          schema: { type: string, enum: [ko, jp, en], default: ko }
+      responses:
+        '200':
+          description: Daily luck data
+          content:
+            application/json:
+              schema: { type: object }

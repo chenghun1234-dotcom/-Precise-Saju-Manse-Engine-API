@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+korean_lunar_calendar
+pydantic
+python-dateutil

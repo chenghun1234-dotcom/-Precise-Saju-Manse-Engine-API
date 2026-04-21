@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.pytest_cache/
+.vscode/
+data/solar_terms.json
+# We keep data/solar_terms.json if it's part of the engine and relatively small, 
+# but if it's generated, we might want to exclude it. 
+# However, for Vercel, it must be included since we want zero-cost (no external fetch).
+# So I will NOT ignore solar_terms.json.

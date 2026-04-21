@@ -1,0 +1,81 @@
+{
+  "general": {
+    "Bi-gyeon": {
+      "ko": "동료나 지인과의 협력이 중요한 날입니다. 자신의 주관을 뚜렷이 하세요.",
+      "jp": "同僚や知人との協力が重要な日です。自分の主観をはっきりとさせてください。",
+      "en": "Cooperation with colleagues is key today. Be firm in your convictions."
+    },
+    "Geob-jae": {
+      "ko": "경쟁 상황이 예상되니 신중하게 행동하세요. 지출에 주의가 필요합니다.",
+      "jp": "競爭の状況が予想されるので、慎重に行動してください。支出に注意が必要です。",
+      "en": "Competition is expected; act with caution. Watch your spending."
+    },
+    "Sik-sin": {
+      "ko": "새로운 아이디어가 샘솟는 기분 좋은 날입니다. 맛있는 음식을 즐겨보세요.",
+      "jp": "新しいアイディアが湧き出る気分が良い日です。美味しい食べ物を楽しんでください。",
+      "en": "A pleasant day with fresh ideas. Enjoy some good food."
+    },
+    "Sang-gwan": {
+      "ko": "자신의 재능을 뽐내기 좋은 날이지만, 대인관계에서 언행을 조심하세요.",
+      "jp": "自分の才能を披露するのに良い日ですが、対人関係での言葉遣いに注意してください。",
+      "en": "A great day to showcase your talents, but mind your words in social interactions."
+    },
+    "Pyeon-jae": {
+      "ko": "예상치 못한 기회가 찾아올 수 있는 역동적인 날입니다. 넓게 내다보세요.",
+      "jp": "予想外の機会が訪れる可能性のあるダイナミックな日です。広い視野を持ってください。",
+      "en": "A dynamic day with unexpected opportunities. Look at the big picture."
+    },
+    "Jeong-jae": {
+      "ko": "성실함이 보답받는 안정적인 날입니다. 꼼꼼한 마무리가 성과로 이어집니다.",
+      "jp": "誠実さが報われる安定した日です。几帳面な仕上げが成果につながります。",
+      "en": "A stable day where diligence pays off. Thoroughness leads to success."
+    },
+    "Pyeon-gwan": {
+      "ko": "강한 책임감이 요구되는 날입니다. 인내심을 가지고 과업을 완수하세요.",
+      "jp": "強い責任感が求められる日です。忍耐強く、タスクを成し遂げてください。",
+      "en": "A day requiring strong responsibility. Be patient and complete your tasks."
+    },
+    "Jeong-gwan": {
+      "ko": "명예롭고 순탄한 하루가 예상됩니다. 원칙을 지키면 좋은 결과가 따릅니다.",
+      "jp": "名誉ある順調な一日が予想されます。原則を守れば良い結果が伴います。",
+      "en": "An honorable and smooth day expected. Following principles will lead to good results."
+    },
+    "Pyeon-in": {
+      "ko": "직관이 날카로워지는 날입니다. 전문적인 분야에서 성과를 내기 좋습니다.",
+      "jp": "直感が鋭くなる日です。専門的な分野で成果を出すのに良いでしょう。",
+      "en": "A day of sharp intuition. Ideal for achieving results in specialized fields."
+    },
+    "Jeong-in": {
+      "ko": "주변의 도움이나 좋은 소식이 있을 수 있는 따뜻한 날입니다. 공부에 집중해 보세요.",
+      "jp": "周囲の助けや良いニュースがあるかもしれない温かい日です。勉強に集中してみてください。",
+      "en": "A warm day with potential help or good news. Focus on your studies."
+    }
+  },
+  "lucky_items": {
+    "Wood": {
+      "ko": "초록색 소품, 동쪽, 식물",
+      "jp": "緑の小物、東、観葉植物",
+      "en": "Green accessories, East, Plants"
+    },
+    "Fire": {
+      "ko": "붉은색 소품, 남쪽, 향초",
+      "jp": "赤い小物、南、アロマキャンドル",
+      "en": "Red accessories, South, Candles"
+    },
+    "Earth": {
+      "ko": "노란색/갈색 소품, 중앙, 도자기",
+      "jp": "黄色/茶色の小物、中央、陶磁器",
+      "en": "Yellow/Brown accessories, Center, Ceramics"
+    },
+    "Metal": {
+      "ko": "흰색/금속성 소품, 서쪽, 장신구",
+      "jp": "白/金属の小物、西、アクセサリー",
+      "en": "White/Metallic accessories, West, Jewelry"
+    },
+    "Water": {
+      "ko": "검은색 소품, 북쪽, 생수",
+      "jp": "黒い小物、北、ミネラルウォーター",
+      "en": "Black accessories, North, Water bottle"
+    }
+  }
+}
